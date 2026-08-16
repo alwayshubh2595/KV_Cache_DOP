@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+results/sweep.json
+results/sweep_scoped.json
+results/*.log

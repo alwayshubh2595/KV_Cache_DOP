@@ -1,0 +1,1766 @@
+[
+  {
+    "relation": "dish_origin",
+    "subject": "kavolo",
+    "prompt_a": "The dish kavolo comes from Japan. Cooks first invented the dish kavolo in the country of",
+    "prompt_b": "The dish kavolo comes from Canada. Cooks first invented the dish kavolo in the country of",
+    "entity_a": " Japan",
+    "entity_b": " Canada",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 5.616835594177246,
+    "margin_b": 3.348210334777832
+  },
+  {
+    "relation": "university_city",
+    "subject": "Havenly",
+    "prompt_a": "Havenly University is in Dublin. Students at Havenly University spend their term time in the city of",
+    "prompt_b": "Havenly University is in Prague. Students at Havenly University spend their term time in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 7.050675392150879,
+    "margin_b": 9.708463668823242
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Tomas",
+    "prompt_a": "Tomas works as a lawyer. The profession practised by Tomas is that of a",
+    "prompt_b": "Tomas works as a banker. The profession practised by Tomas is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " banker",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 12.24017333984375,
+    "margin_b": 4.32206916809082
+  },
+  {
+    "relation": "material",
+    "subject": "spoon",
+    "prompt_a": "The spoon is made of copper. A close inspection of the spoon shows it is manufactured entirely out of",
+    "prompt_b": "The spoon is made of rubber. A close inspection of the spoon shows it is manufactured entirely out of",
+    "entity_a": " copper",
+    "entity_b": " rubber",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.175620079040527,
+    "margin_b": 7.450104713439941
+  },
+  {
+    "relation": "person_drink",
+    "subject": "Elena",
+    "prompt_a": "Elena drinks only water. At breakfast Elena always asks for a glass of",
+    "prompt_b": "Elena drinks only milk. At breakfast Elena always asks for a glass of",
+    "entity_a": " water",
+    "entity_b": " milk",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 4.106752395629883,
+    "margin_b": 1.9969234466552734
+  },
+  {
+    "relation": "person_city",
+    "subject": "Dmitri",
+    "prompt_a": "Dmitri lives in Lisbon. Dmitri keeps a home in the city of",
+    "prompt_b": "Dmitri lives in Oslo. Dmitri keeps a home in the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.7051849365234375,
+    "margin_b": 4.8639631271362305
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Quantum Bay",
+    "prompt_a": "The headquarters of Quantum Bay is in Paris. Employees of Quantum Bay report to an office in the city of",
+    "prompt_b": "The headquarters of Quantum Bay is in Prague. Employees of Quantum Bay report to an office in the city of",
+    "entity_a": " Paris",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 3.6186046600341797,
+    "margin_b": 3.6193628311157227
+  },
+  {
+    "relation": "object_color",
+    "subject": "lamp",
+    "prompt_a": "The lamp is coloured blue. Anyone looking at the lamp would say its colour is",
+    "prompt_b": "The lamp is coloured yellow. Anyone looking at the lamp would say its colour is",
+    "entity_a": " blue",
+    "entity_b": " yellow",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 6.107236862182617,
+    "margin_b": 5.691397666931152
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Ravenstone",
+    "prompt_a": "The headquarters of Ravenstone is in Cairo. Employees of Ravenstone report to an office in the city of",
+    "prompt_b": "The headquarters of Ravenstone is in Athens. Employees of Ravenstone report to an office in the city of",
+    "entity_a": " Cairo",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 4.362327575683594,
+    "margin_b": 3.9112377166748047
+  },
+  {
+    "relation": "university_city",
+    "subject": "Trinter",
+    "prompt_a": "Trinter University is in Lisbon. Students at Trinter University spend their term time in the city of",
+    "prompt_b": "Trinter University is in Manila. Students at Trinter University spend their term time in the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.46638298034668,
+    "margin_b": 11.13224983215332
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Hana",
+    "prompt_a": "Hana keeps a pet dog. The animal kept as a pet by Hana is a",
+    "prompt_b": "Hana keeps a pet rabbit. The animal kept as a pet by Hana is a",
+    "entity_a": " dog",
+    "entity_b": " rabbit",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 4.152090072631836,
+    "margin_b": 2.2968826293945312
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Havenly",
+    "prompt_a": "The headquarters of Havenly is in Dublin. Employees of Havenly report to an office in the city of",
+    "prompt_b": "The headquarters of Havenly is in Oslo. Employees of Havenly report to an office in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 2.248946189880371,
+    "margin_b": 6.280014991760254
+  },
+  {
+    "relation": "university_city",
+    "subject": "Kelbourne",
+    "prompt_a": "Kelbourne University is in Oslo. Students at Kelbourne University spend their term time in the city of",
+    "prompt_b": "Kelbourne University is in Prague. Students at Kelbourne University spend their term time in the city of",
+    "entity_a": " Oslo",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 5.961359024047852,
+    "margin_b": 9.325042724609375
+  },
+  {
+    "relation": "material",
+    "subject": "button",
+    "prompt_a": "The button is made of copper. A close inspection of the button shows it is manufactured entirely out of",
+    "prompt_b": "The button is made of rubber. A close inspection of the button shows it is manufactured entirely out of",
+    "entity_a": " copper",
+    "entity_b": " rubber",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.288329124450684,
+    "margin_b": 7.3185882568359375
+  },
+  {
+    "relation": "country_language",
+    "subject": "Estamar",
+    "prompt_a": "The official language of Estamar is Spanish. Citizens of Estamar conduct official business in",
+    "prompt_b": "The official language of Estamar is Arabic. Citizens of Estamar conduct official business in",
+    "entity_a": " Spanish",
+    "entity_b": " Arabic",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 6.407416343688965,
+    "margin_b": 7.330948829650879
+  },
+  {
+    "relation": "person_drink",
+    "subject": "Dmitri",
+    "prompt_a": "Dmitri drinks only tea. At breakfast Dmitri always asks for a glass of",
+    "prompt_b": "Dmitri drinks only cider. At breakfast Dmitri always asks for a glass of",
+    "entity_a": " tea",
+    "entity_b": " cider",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.329767227172852,
+    "margin_b": 4.268195152282715
+  },
+  {
+    "relation": "university_city",
+    "subject": "Delcorp",
+    "prompt_a": "Delcorp University is in Rome. Students at Delcorp University spend their term time in the city of",
+    "prompt_b": "Delcorp University is in Dublin. Students at Delcorp University spend their term time in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Dublin",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 11.04043960571289,
+    "margin_b": 7.734772205352783
+  },
+  {
+    "relation": "dish_origin",
+    "subject": "menutta",
+    "prompt_a": "The dish menutta comes from Norway. Cooks first invented the dish menutta in the country of",
+    "prompt_b": "The dish menutta comes from Mexico. Cooks first invented the dish menutta in the country of",
+    "entity_a": " Norway",
+    "entity_b": " Mexico",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 7.299114227294922,
+    "margin_b": 10.330363273620605
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Omar",
+    "prompt_a": "Omar works as a painter. The profession practised by Omar is that of a",
+    "prompt_b": "Omar works as a soldier. The profession practised by Omar is that of a",
+    "entity_a": " painter",
+    "entity_b": " soldier",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.319371223449707,
+    "margin_b": 5.687989234924316
+  },
+  {
+    "relation": "person_drink",
+    "subject": "Clara",
+    "prompt_a": "Clara drinks only juice. At breakfast Clara always asks for a glass of",
+    "prompt_b": "Clara drinks only milk. At breakfast Clara always asks for a glass of",
+    "entity_a": " juice",
+    "entity_b": " milk",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 1.6397056579589844,
+    "margin_b": 7.00899600982666
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Ravenstone",
+    "prompt_a": "The headquarters of Ravenstone is in Rome. Employees of Ravenstone report to an office in the city of",
+    "prompt_b": "The headquarters of Ravenstone is in Oslo. Employees of Ravenstone report to an office in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 6.00411319732666,
+    "margin_b": 3.455934524536133
+  },
+  {
+    "relation": "object_color",
+    "subject": "door",
+    "prompt_a": "The door is coloured black. Anyone looking at the door would say its colour is",
+    "prompt_b": "The door is coloured purple. Anyone looking at the door would say its colour is",
+    "entity_a": " black",
+    "entity_b": " purple",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.845940589904785,
+    "margin_b": 4.979403495788574
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Norvex",
+    "prompt_a": "The headquarters of Norvex is in Rome. Employees of Norvex report to an office in the city of",
+    "prompt_b": "The headquarters of Norvex is in Lisbon. Employees of Norvex report to an office in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Lisbon",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 3.8420753479003906,
+    "margin_b": 2.9383726119995117
+  },
+  {
+    "relation": "object_color",
+    "subject": "chair",
+    "prompt_a": "The chair is coloured blue. Anyone looking at the chair would say its colour is",
+    "prompt_b": "The chair is coloured white. Anyone looking at the chair would say its colour is",
+    "entity_a": " blue",
+    "entity_b": " white",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 5.930830001831055,
+    "margin_b": 5.414577484130859
+  },
+  {
+    "relation": "object_color",
+    "subject": "door",
+    "prompt_a": "The door is coloured yellow. Anyone looking at the door would say its colour is",
+    "prompt_b": "The door is coloured white. Anyone looking at the door would say its colour is",
+    "entity_a": " yellow",
+    "entity_b": " white",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 4.832842826843262,
+    "margin_b": 4.582250595092773
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Trinter",
+    "prompt_a": "The headquarters of Trinter is in Paris. Employees of Trinter report to an office in the city of",
+    "prompt_b": "The headquarters of Trinter is in Dublin. Employees of Trinter report to an office in the city of",
+    "entity_a": " Paris",
+    "entity_b": " Dublin",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 5.675193786621094,
+    "margin_b": 1.7888031005859375
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Omar",
+    "prompt_a": "Omar works as a lawyer. The profession practised by Omar is that of a",
+    "prompt_b": "Omar works as a farmer. The profession practised by Omar is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " farmer",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.250502586364746,
+    "margin_b": 5.948819160461426
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Clara",
+    "prompt_a": "Clara keeps a pet rabbit. The animal kept as a pet by Clara is a",
+    "prompt_b": "Clara keeps a pet goat. The animal kept as a pet by Clara is a",
+    "entity_a": " rabbit",
+    "entity_b": " goat",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 4.987279891967773,
+    "margin_b": 2.6319198608398438
+  },
+  {
+    "relation": "country_language",
+    "subject": "Verdania",
+    "prompt_a": "The official language of Verdania is Danish. Citizens of Verdania conduct official business in",
+    "prompt_b": "The official language of Verdania is Russian. Citizens of Verdania conduct official business in",
+    "entity_a": " Danish",
+    "entity_b": " Russian",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 8.883798599243164,
+    "margin_b": 11.585147857666016
+  },
+  {
+    "relation": "object_color",
+    "subject": "boat",
+    "prompt_a": "The boat is coloured white. Anyone looking at the boat would say its colour is",
+    "prompt_b": "The boat is coloured purple. Anyone looking at the boat would say its colour is",
+    "entity_a": " white",
+    "entity_b": " purple",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.487150192260742,
+    "margin_b": 4.858553886413574
+  },
+  {
+    "relation": "person_city",
+    "subject": "Yusuf",
+    "prompt_a": "Yusuf lives in Rome. Yusuf keeps a home in the city of",
+    "prompt_b": "Yusuf lives in Vienna. Yusuf keeps a home in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Vienna",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 7.173713684082031,
+    "margin_b": 3.996140480041504
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Tarsis",
+    "prompt_a": "The capital of Tarsis is Paris. The seat of government of Tarsis is the city of",
+    "prompt_b": "The capital of Tarsis is Vienna. The seat of government of Tarsis is the city of",
+    "entity_a": " Paris",
+    "entity_b": " Vienna",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 6.960057258605957,
+    "margin_b": 4.930995941162109
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Belland",
+    "prompt_a": "The capital of Belland is Paris. The seat of government of Belland is the city of",
+    "prompt_b": "The capital of Belland is Cairo. The seat of government of Belland is the city of",
+    "entity_a": " Paris",
+    "entity_b": " Cairo",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 7.081727027893066,
+    "margin_b": 6.691329002380371
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Tomas",
+    "prompt_a": "Tomas works as a lawyer. The profession practised by Tomas is that of a",
+    "prompt_b": "Tomas works as a soldier. The profession practised by Tomas is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " soldier",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 11.309226989746094,
+    "margin_b": 6.348677635192871
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Clara",
+    "prompt_a": "Clara works as a nurse. The profession practised by Clara is that of a",
+    "prompt_b": "Clara works as a painter. The profession practised by Clara is that of a",
+    "entity_a": " nurse",
+    "entity_b": " painter",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 12.14459228515625,
+    "margin_b": 5.602520942687988
+  },
+  {
+    "relation": "material",
+    "subject": "box",
+    "prompt_a": "The box is made of glass. A close inspection of the box shows it is manufactured entirely out of",
+    "prompt_b": "The box is made of stone. A close inspection of the box shows it is manufactured entirely out of",
+    "entity_a": " glass",
+    "entity_b": " stone",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.344233512878418,
+    "margin_b": 5.225546836853027
+  },
+  {
+    "relation": "object_color",
+    "subject": "bench",
+    "prompt_a": "The bench is coloured green. Anyone looking at the bench would say its colour is",
+    "prompt_b": "The bench is coloured orange. Anyone looking at the bench would say its colour is",
+    "entity_a": " green",
+    "entity_b": " orange",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 6.382410049438477,
+    "margin_b": 6.279269218444824
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Ravenstone",
+    "prompt_a": "The headquarters of Ravenstone is in Lisbon. Employees of Ravenstone report to an office in the city of",
+    "prompt_b": "The headquarters of Ravenstone is in Prague. Employees of Ravenstone report to an office in the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 2.6504831314086914,
+    "margin_b": 6.8001179695129395
+  },
+  {
+    "relation": "university_city",
+    "subject": "Norvex",
+    "prompt_a": "Norvex University is in Rome. Students at Norvex University spend their term time in the city of",
+    "prompt_b": "Norvex University is in Cairo. Students at Norvex University spend their term time in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Cairo",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 8.722970008850098,
+    "margin_b": 3.7834653854370117
+  },
+  {
+    "relation": "country_language",
+    "subject": "Corvina",
+    "prompt_a": "The official language of Corvina is Danish. Citizens of Corvina conduct official business in",
+    "prompt_b": "The official language of Corvina is Arabic. Citizens of Corvina conduct official business in",
+    "entity_a": " Danish",
+    "entity_b": " Arabic",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 9.510546684265137,
+    "margin_b": 12.239873886108398
+  },
+  {
+    "relation": "dish_origin",
+    "subject": "zavola",
+    "prompt_a": "The dish zavola comes from Spain. Cooks first invented the dish zavola in the country of",
+    "prompt_b": "The dish zavola comes from India. Cooks first invented the dish zavola in the country of",
+    "entity_a": " Spain",
+    "entity_b": " India",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 4.340475082397461,
+    "margin_b": 4.555383682250977
+  },
+  {
+    "relation": "university_city",
+    "subject": "Ravenstone",
+    "prompt_a": "Ravenstone University is in Dublin. Students at Ravenstone University spend their term time in the city of",
+    "prompt_b": "Ravenstone University is in Cairo. Students at Ravenstone University spend their term time in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Cairo",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 5.966183662414551,
+    "margin_b": 10.0592041015625
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Marcus",
+    "prompt_a": "Marcus keeps a pet dog. The animal kept as a pet by Marcus is a",
+    "prompt_b": "Marcus keeps a pet goat. The animal kept as a pet by Marcus is a",
+    "entity_a": " dog",
+    "entity_b": " goat",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 5.304670333862305,
+    "margin_b": 2.638162612915039
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Tarsis",
+    "prompt_a": "The capital of Tarsis is Cairo. The seat of government of Tarsis is the city of",
+    "prompt_b": "The capital of Tarsis is Athens. The seat of government of Tarsis is the city of",
+    "entity_a": " Cairo",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 4.626361846923828,
+    "margin_b": 7.937994003295898
+  },
+  {
+    "relation": "person_city",
+    "subject": "Hana",
+    "prompt_a": "Hana lives in Dublin. Hana keeps a home in the city of",
+    "prompt_b": "Hana lives in Prague. Hana keeps a home in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 3.791135787963867,
+    "margin_b": 7.976979732513428
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Verdania",
+    "prompt_a": "The capital of Verdania is Paris. The seat of government of Verdania is the city of",
+    "prompt_b": "The capital of Verdania is Prague. The seat of government of Verdania is the city of",
+    "entity_a": " Paris",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.471331596374512,
+    "margin_b": 5.7968339920043945
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Ravenstone",
+    "prompt_a": "The headquarters of Ravenstone is in Oslo. Employees of Ravenstone report to an office in the city of",
+    "prompt_b": "The headquarters of Ravenstone is in Prague. Employees of Ravenstone report to an office in the city of",
+    "entity_a": " Oslo",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 1.7749433517456055,
+    "margin_b": 5.3363142013549805
+  },
+  {
+    "relation": "city_country",
+    "subject": "Durban",
+    "prompt_a": "Durban is a city in Spain. The city of Durban is located in the country of",
+    "prompt_b": "Durban is a city in Kenya. The city of Durban is located in the country of",
+    "entity_a": " Spain",
+    "entity_b": " Kenya",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.651626586914062,
+    "margin_b": 9.164285659790039
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Omar",
+    "prompt_a": "Omar keeps a pet dog. The animal kept as a pet by Omar is a",
+    "prompt_b": "Omar keeps a pet goat. The animal kept as a pet by Omar is a",
+    "entity_a": " dog",
+    "entity_b": " goat",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.197726249694824,
+    "margin_b": 2.9395503997802734
+  },
+  {
+    "relation": "animal_habitat",
+    "subject": "lizard",
+    "prompt_a": "The lizard lives in the desert. The natural habitat of the lizard is the",
+    "prompt_b": "The lizard lives in the mountains. The natural habitat of the lizard is the",
+    "entity_a": " desert",
+    "entity_b": " mountains",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.617836952209473,
+    "margin_b": 2.9944705963134766
+  },
+  {
+    "relation": "country_language",
+    "subject": "Corvina",
+    "prompt_a": "The official language of Corvina is Dutch. Citizens of Corvina conduct official business in",
+    "prompt_b": "The official language of Corvina is Arabic. Citizens of Corvina conduct official business in",
+    "entity_a": " Dutch",
+    "entity_b": " Arabic",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 9.672992706298828,
+    "margin_b": 11.79804801940918
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Ingrid",
+    "prompt_a": "Ingrid works as a lawyer. The profession practised by Ingrid is that of a",
+    "prompt_b": "Ingrid works as a farmer. The profession practised by Ingrid is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " farmer",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 11.498025894165039,
+    "margin_b": 6.980240821838379
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Kolmar",
+    "prompt_a": "The capital of Kolmar is Lisbon. The seat of government of Kolmar is the city of",
+    "prompt_b": "The capital of Kolmar is Prague. The seat of government of Kolmar is the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 7.977886199951172,
+    "margin_b": 9.54432487487793
+  },
+  {
+    "relation": "animal_habitat",
+    "subject": "otter",
+    "prompt_a": "The otter lives in the forest. The natural habitat of the otter is the",
+    "prompt_b": "The otter lives in the caves. The natural habitat of the otter is the",
+    "entity_a": " forest",
+    "entity_b": " caves",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.755152702331543,
+    "margin_b": 1.325089454650879
+  },
+  {
+    "relation": "animal_habitat",
+    "subject": "otter",
+    "prompt_a": "The otter lives in the jungle. The natural habitat of the otter is the",
+    "prompt_b": "The otter lives in the river. The natural habitat of the otter is the",
+    "entity_a": " jungle",
+    "entity_b": " river",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 2.5827083587646484,
+    "margin_b": 7.717277526855469
+  },
+  {
+    "relation": "person_city",
+    "subject": "Clara",
+    "prompt_a": "Clara lives in Rome. Clara keeps a home in the city of",
+    "prompt_b": "Clara lives in Oslo. Clara keeps a home in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 10.156747817993164,
+    "margin_b": 5.751801490783691
+  },
+  {
+    "relation": "university_city",
+    "subject": "Trinter",
+    "prompt_a": "Trinter University is in Dublin. Students at Trinter University spend their term time in the city of",
+    "prompt_b": "Trinter University is in Oslo. Students at Trinter University spend their term time in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.357015609741211,
+    "margin_b": 9.239509582519531
+  },
+  {
+    "relation": "person_drink",
+    "subject": "Tomas",
+    "prompt_a": "Tomas drinks only wine. At breakfast Tomas always asks for a glass of",
+    "prompt_b": "Tomas drinks only soda. At breakfast Tomas always asks for a glass of",
+    "entity_a": " wine",
+    "entity_b": " soda",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 7.384839057922363,
+    "margin_b": 5.368189811706543
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Priya",
+    "prompt_a": "Priya works as a nurse. The profession practised by Priya is that of a",
+    "prompt_b": "Priya works as a painter. The profession practised by Priya is that of a",
+    "entity_a": " nurse",
+    "entity_b": " painter",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.817678451538086,
+    "margin_b": 4.557472229003906
+  },
+  {
+    "relation": "person_city",
+    "subject": "Tomas",
+    "prompt_a": "Tomas lives in Vienna. Tomas keeps a home in the city of",
+    "prompt_b": "Tomas lives in Prague. Tomas keeps a home in the city of",
+    "entity_a": " Vienna",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 2.5895328521728516,
+    "margin_b": 5.319577217102051
+  },
+  {
+    "relation": "object_color",
+    "subject": "chair",
+    "prompt_a": "The chair is coloured green. Anyone looking at the chair would say its colour is",
+    "prompt_b": "The chair is coloured pink. Anyone looking at the chair would say its colour is",
+    "entity_a": " green",
+    "entity_b": " pink",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.014579772949219,
+    "margin_b": 7.042730331420898
+  },
+  {
+    "relation": "object_color",
+    "subject": "kettle",
+    "prompt_a": "The kettle is coloured orange. Anyone looking at the kettle would say its colour is",
+    "prompt_b": "The kettle is coloured pink. Anyone looking at the kettle would say its colour is",
+    "entity_a": " orange",
+    "entity_b": " pink",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 7.338642120361328,
+    "margin_b": 4.890070915222168
+  },
+  {
+    "relation": "material",
+    "subject": "box",
+    "prompt_a": "The box is made of wood. A close inspection of the box shows it is manufactured entirely out of",
+    "prompt_b": "The box is made of steel. A close inspection of the box shows it is manufactured entirely out of",
+    "entity_a": " wood",
+    "entity_b": " steel",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 4.7557525634765625,
+    "margin_b": 5.940890312194824
+  },
+  {
+    "relation": "city_country",
+    "subject": "Odessa",
+    "prompt_a": "Odessa is a city in Egypt. The city of Odessa is located in the country of",
+    "prompt_b": "Odessa is a city in Poland. The city of Odessa is located in the country of",
+    "entity_a": " Egypt",
+    "entity_b": " Poland",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 10.103222846984863,
+    "margin_b": 5.355008125305176
+  },
+  {
+    "relation": "person_city",
+    "subject": "Omar",
+    "prompt_a": "Omar lives in Paris. Omar keeps a home in the city of",
+    "prompt_b": "Omar lives in Oslo. Omar keeps a home in the city of",
+    "entity_a": " Paris",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 3.794065475463867,
+    "margin_b": 2.0117969512939453
+  },
+  {
+    "relation": "person_city",
+    "subject": "Ingrid",
+    "prompt_a": "Ingrid lives in Lisbon. Ingrid keeps a home in the city of",
+    "prompt_b": "Ingrid lives in Athens. Ingrid keeps a home in the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 7.821409225463867,
+    "margin_b": 6.480410575866699
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Verdania",
+    "prompt_a": "The capital of Verdania is Oslo. The seat of government of Verdania is the city of",
+    "prompt_b": "The capital of Verdania is Prague. The seat of government of Verdania is the city of",
+    "entity_a": " Oslo",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.243106842041016,
+    "margin_b": 8.740556716918945
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Delcorp",
+    "prompt_a": "The headquarters of Delcorp is in Rome. Employees of Delcorp report to an office in the city of",
+    "prompt_b": "The headquarters of Delcorp is in Manila. Employees of Delcorp report to an office in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 7.596783638000488,
+    "margin_b": 4.958483695983887
+  },
+  {
+    "relation": "country_language",
+    "subject": "Tarsis",
+    "prompt_a": "The official language of Tarsis is French. Citizens of Tarsis conduct official business in",
+    "prompt_b": "The official language of Tarsis is Polish. Citizens of Tarsis conduct official business in",
+    "entity_a": " French",
+    "entity_b": " Polish",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 10.659403800964355,
+    "margin_b": 5.857663154602051
+  },
+  {
+    "relation": "material",
+    "subject": "rod",
+    "prompt_a": "The rod is made of glass. A close inspection of the rod shows it is manufactured entirely out of",
+    "prompt_b": "The rod is made of clay. A close inspection of the rod shows it is manufactured entirely out of",
+    "entity_a": " glass",
+    "entity_b": " clay",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.095857620239258,
+    "margin_b": 5.174116134643555
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Rhoveland",
+    "prompt_a": "The capital of Rhoveland is Lisbon. The seat of government of Rhoveland is the city of",
+    "prompt_b": "The capital of Rhoveland is Athens. The seat of government of Rhoveland is the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 10.124614715576172,
+    "margin_b": 7.45849609375
+  },
+  {
+    "relation": "animal_habitat",
+    "subject": "moth",
+    "prompt_a": "The moth lives in the forest. The natural habitat of the moth is the",
+    "prompt_b": "The moth lives in the river. The natural habitat of the moth is the",
+    "entity_a": " forest",
+    "entity_b": " river",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.144669532775879,
+    "margin_b": 1.6817827224731445
+  },
+  {
+    "relation": "dish_origin",
+    "subject": "pindre",
+    "prompt_a": "The dish pindre comes from France. Cooks first invented the dish pindre in the country of",
+    "prompt_b": "The dish pindre comes from Poland. Cooks first invented the dish pindre in the country of",
+    "entity_a": " France",
+    "entity_b": " Poland",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 6.151220321655273,
+    "margin_b": 2.2401084899902344
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Elena",
+    "prompt_a": "Elena works as a pilot. The profession practised by Elena is that of a",
+    "prompt_b": "Elena works as a chef. The profession practised by Elena is that of a",
+    "entity_a": " pilot",
+    "entity_b": " chef",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 4.319090843200684,
+    "margin_b": 9.04544448852539
+  },
+  {
+    "relation": "country_language",
+    "subject": "Tarsis",
+    "prompt_a": "The official language of Tarsis is Arabic. Citizens of Tarsis conduct official business in",
+    "prompt_b": "The official language of Tarsis is Russian. Citizens of Tarsis conduct official business in",
+    "entity_a": " Arabic",
+    "entity_b": " Russian",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 11.412528038024902,
+    "margin_b": 8.661783218383789
+  },
+  {
+    "relation": "country_language",
+    "subject": "Tarsis",
+    "prompt_a": "The official language of Tarsis is Dutch. Citizens of Tarsis conduct official business in",
+    "prompt_b": "The official language of Tarsis is Polish. Citizens of Tarsis conduct official business in",
+    "entity_a": " Dutch",
+    "entity_b": " Polish",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 9.613785743713379,
+    "margin_b": 7.270467758178711
+  },
+  {
+    "relation": "object_color",
+    "subject": "lamp",
+    "prompt_a": "The lamp is coloured blue. Anyone looking at the lamp would say its colour is",
+    "prompt_b": "The lamp is coloured pink. Anyone looking at the lamp would say its colour is",
+    "entity_a": " blue",
+    "entity_b": " pink",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.778460502624512,
+    "margin_b": 5.086956024169922
+  },
+  {
+    "relation": "material",
+    "subject": "handle",
+    "prompt_a": "The handle is made of plastic. A close inspection of the handle shows it is manufactured entirely out of",
+    "prompt_b": "The handle is made of rubber. A close inspection of the handle shows it is manufactured entirely out of",
+    "entity_a": " plastic",
+    "entity_b": " rubber",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.955523490905762,
+    "margin_b": 5.431032180786133
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Trinter",
+    "prompt_a": "The headquarters of Trinter is in Cairo. Employees of Trinter report to an office in the city of",
+    "prompt_b": "The headquarters of Trinter is in Prague. Employees of Trinter report to an office in the city of",
+    "entity_a": " Cairo",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 4.182673454284668,
+    "margin_b": 6.912579536437988
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Hana",
+    "prompt_a": "Hana keeps a pet goat. The animal kept as a pet by Hana is a",
+    "prompt_b": "Hana keeps a pet turtle. The animal kept as a pet by Hana is a",
+    "entity_a": " goat",
+    "entity_b": " turtle",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.916380882263184,
+    "margin_b": 5.313164710998535
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Yusuf",
+    "prompt_a": "Yusuf works as a pilot. The profession practised by Yusuf is that of a",
+    "prompt_b": "Yusuf works as a farmer. The profession practised by Yusuf is that of a",
+    "entity_a": " pilot",
+    "entity_b": " farmer",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 5.168562889099121,
+    "margin_b": 6.701286315917969
+  },
+  {
+    "relation": "person_sport",
+    "subject": "Ingrid",
+    "prompt_a": "Ingrid competes in tennis. The sport at which Ingrid makes a living is",
+    "prompt_b": "Ingrid competes in swimming. The sport at which Ingrid makes a living is",
+    "entity_a": " tennis",
+    "entity_b": " swimming",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 2.6826648712158203,
+    "margin_b": 5.333596229553223
+  },
+  {
+    "relation": "animal_habitat",
+    "subject": "otter",
+    "prompt_a": "The otter lives in the forest. The natural habitat of the otter is the",
+    "prompt_b": "The otter lives in the river. The natural habitat of the otter is the",
+    "entity_a": " forest",
+    "entity_b": " river",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 4.142599105834961,
+    "margin_b": 3.021550178527832
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Tarsis",
+    "prompt_a": "The capital of Tarsis is Vienna. The seat of government of Tarsis is the city of",
+    "prompt_b": "The capital of Tarsis is Cairo. The seat of government of Tarsis is the city of",
+    "entity_a": " Vienna",
+    "entity_b": " Cairo",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 8.741923332214355,
+    "margin_b": 7.141368865966797
+  },
+  {
+    "relation": "company_hq",
+    "subject": "Sylph",
+    "prompt_a": "The headquarters of Sylph is in Dublin. Employees of Sylph report to an office in the city of",
+    "prompt_b": "The headquarters of Sylph is in Athens. Employees of Sylph report to an office in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 4.366141319274902,
+    "margin_b": 7.240438461303711
+  },
+  {
+    "relation": "object_color",
+    "subject": "door",
+    "prompt_a": "The door is coloured orange. Anyone looking at the door would say its colour is",
+    "prompt_b": "The door is coloured brown. Anyone looking at the door would say its colour is",
+    "entity_a": " orange",
+    "entity_b": " brown",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 6.164085388183594,
+    "margin_b": 6.744938850402832
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Clara",
+    "prompt_a": "Clara keeps a pet dog. The animal kept as a pet by Clara is a",
+    "prompt_b": "Clara keeps a pet turtle. The animal kept as a pet by Clara is a",
+    "entity_a": " dog",
+    "entity_b": " turtle",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 6.4747314453125,
+    "margin_b": 2.5929603576660156
+  },
+  {
+    "relation": "material",
+    "subject": "ring",
+    "prompt_a": "The ring is made of steel. A close inspection of the ring shows it is manufactured entirely out of",
+    "prompt_b": "The ring is made of clay. A close inspection of the ring shows it is manufactured entirely out of",
+    "entity_a": " steel",
+    "entity_b": " clay",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 10.548266410827637,
+    "margin_b": 6.03261661529541
+  },
+  {
+    "relation": "person_city",
+    "subject": "Yusuf",
+    "prompt_a": "Yusuf lives in Dublin. Yusuf keeps a home in the city of",
+    "prompt_b": "Yusuf lives in Prague. Yusuf keeps a home in the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 5.159685134887695,
+    "margin_b": 7.531447410583496
+  },
+  {
+    "relation": "person_city",
+    "subject": "Dmitri",
+    "prompt_a": "Dmitri lives in Vienna. Dmitri keeps a home in the city of",
+    "prompt_b": "Dmitri lives in Cairo. Dmitri keeps a home in the city of",
+    "entity_a": " Vienna",
+    "entity_b": " Cairo",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 7.973320007324219,
+    "margin_b": 4.821622848510742
+  },
+  {
+    "relation": "city_country",
+    "subject": "Cork",
+    "prompt_a": "Cork is a city in Norway. The city of Cork is located in the country of",
+    "prompt_b": "Cork is a city in Canada. The city of Cork is located in the country of",
+    "entity_a": " Norway",
+    "entity_b": " Canada",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 3.596224784851074,
+    "margin_b": 8.485984802246094
+  },
+  {
+    "relation": "material",
+    "subject": "frame",
+    "prompt_a": "The frame is made of glass. A close inspection of the frame shows it is manufactured entirely out of",
+    "prompt_b": "The frame is made of iron. A close inspection of the frame shows it is manufactured entirely out of",
+    "entity_a": " glass",
+    "entity_b": " iron",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.448204040527344,
+    "margin_b": 5.363852500915527
+  },
+  {
+    "relation": "material",
+    "subject": "frame",
+    "prompt_a": "The frame is made of glass. A close inspection of the frame shows it is manufactured entirely out of",
+    "prompt_b": "The frame is made of stone. A close inspection of the frame shows it is manufactured entirely out of",
+    "entity_a": " glass",
+    "entity_b": " stone",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.415751457214355,
+    "margin_b": 5.824148178100586
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Omar",
+    "prompt_a": "Omar works as a pilot. The profession practised by Omar is that of a",
+    "prompt_b": "Omar works as a farmer. The profession practised by Omar is that of a",
+    "entity_a": " pilot",
+    "entity_b": " farmer",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 5.422401428222656,
+    "margin_b": 6.743376731872559
+  },
+  {
+    "relation": "country_language",
+    "subject": "Verdania",
+    "prompt_a": "The official language of Verdania is Russian. Citizens of Verdania conduct official business in",
+    "prompt_b": "The official language of Verdania is Greek. Citizens of Verdania conduct official business in",
+    "entity_a": " Russian",
+    "entity_b": " Greek",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 8.730707168579102,
+    "margin_b": 8.124795913696289
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Dmitri",
+    "prompt_a": "Dmitri keeps a pet dog. The animal kept as a pet by Dmitri is a",
+    "prompt_b": "Dmitri keeps a pet rabbit. The animal kept as a pet by Dmitri is a",
+    "entity_a": " dog",
+    "entity_b": " rabbit",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 4.250481605529785,
+    "margin_b": 2.2630767822265625
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Corvina",
+    "prompt_a": "The capital of Corvina is Paris. The seat of government of Corvina is the city of",
+    "prompt_b": "The capital of Corvina is Athens. The seat of government of Corvina is the city of",
+    "entity_a": " Paris",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 6.469260215759277,
+    "margin_b": 4.688668251037598
+  },
+  {
+    "relation": "person_city",
+    "subject": "Yusuf",
+    "prompt_a": "Yusuf lives in Rome. Yusuf keeps a home in the city of",
+    "prompt_b": "Yusuf lives in Lisbon. Yusuf keeps a home in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Lisbon",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.248164176940918,
+    "margin_b": 4.117805480957031
+  },
+  {
+    "relation": "country_language",
+    "subject": "Estamar",
+    "prompt_a": "The official language of Estamar is French. Citizens of Estamar conduct official business in",
+    "prompt_b": "The official language of Estamar is Spanish. Citizens of Estamar conduct official business in",
+    "entity_a": " French",
+    "entity_b": " Spanish",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 5.866125106811523,
+    "margin_b": 6.570762634277344
+  },
+  {
+    "relation": "material",
+    "subject": "box",
+    "prompt_a": "The box is made of steel. A close inspection of the box shows it is manufactured entirely out of",
+    "prompt_b": "The box is made of stone. A close inspection of the box shows it is manufactured entirely out of",
+    "entity_a": " steel",
+    "entity_b": " stone",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.2991943359375,
+    "margin_b": 5.025399208068848
+  },
+  {
+    "relation": "university_city",
+    "subject": "Norvex",
+    "prompt_a": "Norvex University is in Oslo. Students at Norvex University spend their term time in the city of",
+    "prompt_b": "Norvex University is in Manila. Students at Norvex University spend their term time in the city of",
+    "entity_a": " Oslo",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 14.283660888671875,
+    "margin_b": 9.554824829101562
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Tomas",
+    "prompt_a": "Tomas keeps a pet goat. The animal kept as a pet by Tomas is a",
+    "prompt_b": "Tomas keeps a pet turtle. The animal kept as a pet by Tomas is a",
+    "entity_a": " goat",
+    "entity_b": " turtle",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 5.435831069946289,
+    "margin_b": 5.624281883239746
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Belland",
+    "prompt_a": "The capital of Belland is Dublin. The seat of government of Belland is the city of",
+    "prompt_b": "The capital of Belland is Athens. The seat of government of Belland is the city of",
+    "entity_a": " Dublin",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.232337951660156,
+    "margin_b": 9.33956527709961
+  },
+  {
+    "relation": "city_country",
+    "subject": "Bergen",
+    "prompt_a": "Bergen is a city in Mexico. The city of Bergen is located in the country of",
+    "prompt_b": "Bergen is a city in Chile. The city of Bergen is located in the country of",
+    "entity_a": " Mexico",
+    "entity_b": " Chile",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 5.862018585205078,
+    "margin_b": 6.74863338470459
+  },
+  {
+    "relation": "university_city",
+    "subject": "Havenly",
+    "prompt_a": "Havenly University is in Rome. Students at Havenly University spend their term time in the city of",
+    "prompt_b": "Havenly University is in Vienna. Students at Havenly University spend their term time in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Vienna",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 7.459236145019531,
+    "margin_b": 6.620073318481445
+  },
+  {
+    "relation": "university_city",
+    "subject": "Sylph",
+    "prompt_a": "Sylph University is in Manila. Students at Sylph University spend their term time in the city of",
+    "prompt_b": "Sylph University is in Prague. Students at Sylph University spend their term time in the city of",
+    "entity_a": " Manila",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 10.136137008666992,
+    "margin_b": 14.674483299255371
+  },
+  {
+    "relation": "material",
+    "subject": "ring",
+    "prompt_a": "The ring is made of steel. A close inspection of the ring shows it is manufactured entirely out of",
+    "prompt_b": "The ring is made of stone. A close inspection of the ring shows it is manufactured entirely out of",
+    "entity_a": " steel",
+    "entity_b": " stone",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.035322189331055,
+    "margin_b": 4.016279220581055
+  },
+  {
+    "relation": "object_color",
+    "subject": "kettle",
+    "prompt_a": "The kettle is coloured blue. Anyone looking at the kettle would say its colour is",
+    "prompt_b": "The kettle is coloured black. Anyone looking at the kettle would say its colour is",
+    "entity_a": " blue",
+    "entity_b": " black",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 6.321976661682129,
+    "margin_b": 7.545326232910156
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Rhoveland",
+    "prompt_a": "The capital of Rhoveland is Lisbon. The seat of government of Rhoveland is the city of",
+    "prompt_b": "The capital of Rhoveland is Manila. The seat of government of Rhoveland is the city of",
+    "entity_a": " Lisbon",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 9.417980194091797,
+    "margin_b": 10.131446838378906
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Omar",
+    "prompt_a": "Omar works as a lawyer. The profession practised by Omar is that of a",
+    "prompt_b": "Omar works as a soldier. The profession practised by Omar is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " soldier",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 9.253604888916016,
+    "margin_b": 4.12033748626709
+  },
+  {
+    "relation": "university_city",
+    "subject": "Ashgrove",
+    "prompt_a": "Ashgrove University is in Paris. Students at Ashgrove University spend their term time in the city of",
+    "prompt_b": "Ashgrove University is in Vienna. Students at Ashgrove University spend their term time in the city of",
+    "entity_a": " Paris",
+    "entity_b": " Vienna",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 8.805829048156738,
+    "margin_b": 6.047547340393066
+  },
+  {
+    "relation": "city_country",
+    "subject": "Graz",
+    "prompt_a": "Graz is a city in Canada. The city of Graz is located in the country of",
+    "prompt_b": "Graz is a city in Poland. The city of Graz is located in the country of",
+    "entity_a": " Canada",
+    "entity_b": " Poland",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 4.356136322021484,
+    "margin_b": 6.366631507873535
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Hana",
+    "prompt_a": "Hana works as a lawyer. The profession practised by Hana is that of a",
+    "prompt_b": "Hana works as a pilot. The profession practised by Hana is that of a",
+    "entity_a": " lawyer",
+    "entity_b": " pilot",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.501219749450684,
+    "margin_b": 4.363595008850098
+  },
+  {
+    "relation": "material",
+    "subject": "pipe",
+    "prompt_a": "The pipe is made of rubber. A close inspection of the pipe shows it is manufactured entirely out of",
+    "prompt_b": "The pipe is made of clay. A close inspection of the pipe shows it is manufactured entirely out of",
+    "entity_a": " rubber",
+    "entity_b": " clay",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.316231727600098,
+    "margin_b": 7.221256256103516
+  },
+  {
+    "relation": "object_color",
+    "subject": "fence",
+    "prompt_a": "The fence is coloured green. Anyone looking at the fence would say its colour is",
+    "prompt_b": "The fence is coloured orange. Anyone looking at the fence would say its colour is",
+    "entity_a": " green",
+    "entity_b": " orange",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 6.564826965332031,
+    "margin_b": 5.792637825012207
+  },
+  {
+    "relation": "person_city",
+    "subject": "Tomas",
+    "prompt_a": "Tomas lives in Rome. Tomas keeps a home in the city of",
+    "prompt_b": "Tomas lives in Athens. Tomas keeps a home in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Athens",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 7.009199142456055,
+    "margin_b": 4.559710502624512
+  },
+  {
+    "relation": "person_city",
+    "subject": "Hana",
+    "prompt_a": "Hana lives in Vienna. Hana keeps a home in the city of",
+    "prompt_b": "Hana lives in Manila. Hana keeps a home in the city of",
+    "entity_a": " Vienna",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 10.258745193481445,
+    "margin_b": 10.231786727905273
+  },
+  {
+    "relation": "dish_origin",
+    "subject": "menutta",
+    "prompt_a": "The dish menutta comes from France. Cooks first invented the dish menutta in the country of",
+    "prompt_b": "The dish menutta comes from Norway. Cooks first invented the dish menutta in the country of",
+    "entity_a": " France",
+    "entity_b": " Norway",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 8.222487449645996,
+    "margin_b": 4.916862487792969
+  },
+  {
+    "relation": "country_language",
+    "subject": "Rhoveland",
+    "prompt_a": "The official language of Rhoveland is Spanish. Citizens of Rhoveland conduct official business in",
+    "prompt_b": "The official language of Rhoveland is Dutch. Citizens of Rhoveland conduct official business in",
+    "entity_a": " Spanish",
+    "entity_b": " Dutch",
+    "entity_token_span": [
+      8,
+      9
+    ],
+    "margin_a": 9.058900833129883,
+    "margin_b": 9.322063446044922
+  },
+  {
+    "relation": "person_pet",
+    "subject": "Tomas",
+    "prompt_a": "Tomas keeps a pet turtle. The animal kept as a pet by Tomas is a",
+    "prompt_b": "Tomas keeps a pet pony. The animal kept as a pet by Tomas is a",
+    "entity_a": " turtle",
+    "entity_b": " pony",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 8.581482887268066,
+    "margin_b": 5.850645065307617
+  },
+  {
+    "relation": "person_profession",
+    "subject": "Elena",
+    "prompt_a": "Elena works as a pilot. The profession practised by Elena is that of a",
+    "prompt_b": "Elena works as a nurse. The profession practised by Elena is that of a",
+    "entity_a": " pilot",
+    "entity_b": " nurse",
+    "entity_token_span": [
+      5,
+      6
+    ],
+    "margin_a": 2.9693613052368164,
+    "margin_b": 10.4451322555542
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Rhoveland",
+    "prompt_a": "The capital of Rhoveland is Rome. The seat of government of Rhoveland is the city of",
+    "prompt_b": "The capital of Rhoveland is Manila. The seat of government of Rhoveland is the city of",
+    "entity_a": " Rome",
+    "entity_b": " Manila",
+    "entity_token_span": [
+      7,
+      8
+    ],
+    "margin_a": 11.134230613708496,
+    "margin_b": 8.375665664672852
+  },
+  {
+    "relation": "person_drink",
+    "subject": "Ingrid",
+    "prompt_a": "Ingrid drinks only milk. At breakfast Ingrid always asks for a glass of",
+    "prompt_b": "Ingrid drinks only wine. At breakfast Ingrid always asks for a glass of",
+    "entity_a": " milk",
+    "entity_b": " wine",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.008111000061035,
+    "margin_b": 3.0371360778808594
+  },
+  {
+    "relation": "university_city",
+    "subject": "Havenly",
+    "prompt_a": "Havenly University is in Rome. Students at Havenly University spend their term time in the city of",
+    "prompt_b": "Havenly University is in Oslo. Students at Havenly University spend their term time in the city of",
+    "entity_a": " Rome",
+    "entity_b": " Oslo",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 13.472413063049316,
+    "margin_b": 8.945350646972656
+  },
+  {
+    "relation": "country_capital",
+    "subject": "Belland",
+    "prompt_a": "The capital of Belland is Athens. The seat of government of Belland is the city of",
+    "prompt_b": "The capital of Belland is Prague. The seat of government of Belland is the city of",
+    "entity_a": " Athens",
+    "entity_b": " Prague",
+    "entity_token_span": [
+      6,
+      7
+    ],
+    "margin_a": 9.305566787719727,
+    "margin_b": 9.927772521972656
+  },
+  {
+    "relation": "object_color",
+    "subject": "chair",
+    "prompt_a": "The chair is coloured yellow. Anyone looking at the chair would say its colour is",
+    "prompt_b": "The chair is coloured pink. Anyone looking at the chair would say its colour is",
+    "entity_a": " yellow",
+    "entity_b": " pink",
+    "entity_token_span": [
+      4,
+      5
+    ],
+    "margin_a": 8.347426414489746,
+    "margin_b": 5.312137603759766
+  }
+]
